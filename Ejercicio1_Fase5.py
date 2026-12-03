@@ -44,3 +44,11 @@ def clasificacion_sesion(sesion):
 
     return compromiso
 
+# Requisito 3:
+"""
+Recorrido de la matriz con ciclo for
+para evaluar cada sesion de la matriz.
+"""
+for sesion in sesiones:
+    print(clasificacion_sesion(sesion))
+
