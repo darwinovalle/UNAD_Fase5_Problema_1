@@ -17,4 +17,30 @@ sesiones = [
     [1007, 200, 8]
 ]
 
+# Requisito 2:
+"""
+Implementacion de la funcion
+que clasifica el nivel de compromiso
+"""
+
+def clasificacion_sesion(sesion):
+
+    """
+    Funcion para clasificar sesion
+    de acuerdo a la logica de negocio.
+    """
+    id_sesion = sesion[0]
+    duracion_sesion = sesion[1]
+    clics_sesion = sesion[2]
+
+    compromiso = None
+
+    if duracion_sesion > 180 and clics_sesion > 8:
+        compromiso = "Alto"
+    elif duracion_sesion < 60 or clics_sesion < 3:
+        compromiso = "Bajo"
+    else:
+        compromiso = "Medio"
+
+    return compromiso
 
