@@ -44,11 +44,36 @@ def clasificacion_sesion(sesion):
 
     return compromiso
 
+# Requisito 4:
+"""
+Realizar informe con los resultados
+obtenidos ID del cliente y clasificacion.
+"""
+
+def generar_informe(sesiones):
+    """
+    Función para mostrar el informe de compromiso
+    de las sesiones de los clientes.
+    """
+    print("INFORME DE COMPROMISO DE CLIENTES")
+    print("-" * 35)
+    print(f"{'ID Cliente':<15}{'Compromiso':<20}")
+    print("-" * 35)
+
+
+
 # Requisito 3:
-"""
-Recorrido de la matriz con ciclo for
-para evaluar cada sesion de la matriz.
-"""
-for sesion in sesiones:
-    print(clasificacion_sesion(sesion))
+    """
+    Recorrido de la matriz con ciclo for
+    para evaluar cada sesion de la matriz.
+    """
+    for sesion in sesiones:
+        id_cliente = sesion[0]
+        compromiso = clasificacion_sesion(sesion)
+
+        print(f"{id_cliente:<15}{compromiso:<20}")
+
+    print("-" * 35)
+
+generar_informe(sesiones)
 
